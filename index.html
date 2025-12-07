@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Empowerment Scripts</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4a1c40; /* Royal Purple - Dignity */
+            --accent: #d4af37; /* Gold - Wisdom */
+            --bg-light: #fdfbf7; /* Creamy White */
+            --text-main: #333333;
+            --q-bg: #f3e5f5; /* Light Lavender */
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #e0e0e0; /* Outer background */
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+            color: var(--text-main);
+        }
+
+        /* Mobile Friendly Container */
+        .container {
+            max-width: 550px; /* Mobile width optimized */
+            margin: 0 auto;
+        }
+
+        .page {
+            background-color: var(--bg-light);
+            padding: 40px 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+        }
+
+        .page:last-child {
+            page-break-after: auto;
+        }
+
+        /* Cover Page */
+        .cover-page {
+            text-align: center;
+            border: 3px solid var(--primary);
+            outline: 5px solid var(--accent);
+            outline-offset: -10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 600px;
+            background: linear-gradient(135deg, #4a1c40 0%, #2c0e25 100%);
+            color: white;
+        }
+
+        .cover-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8em;
+            margin: 0;
+            line-height: 1.1;
+            text-transform: uppercase;
+        }
+
+        .bangla-title {
+            font-size: 1.2em;
+            margin-top: 15px;
+            font-weight: 500;
+            opacity: 0.9;
+        }
+
+        .tagline {
+            background: rgba(212, 175, 55, 0.2);
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-top: 30px;
+            font-size: 0.9em;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+        }
+
+        /* Content Styling */
+        h2 {
+            color: var(--primary);
+            border-bottom: 1px solid var(--accent);
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8em;
+        }
+
+        .intro-text {
+            font-style: italic;
+            color: #555;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Q&A Cards */
+        .script-card {
+            margin-bottom: 40px;
+        }
+
+        .question-box {
+            background: var(--q-bg);
+            padding: 15px 20px;
+            border-radius: 15px 15px 15px 0;
+            margin-bottom: 15px;
+            position: relative;
+            border-left: 5px solid var(--primary);
+        }
+
+        .q-label {
+            font-weight: bold;
+            color: var(--primary);
+            font-size: 0.9em;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .q-text {
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+
+        .answer-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 15px 0 15px 15px;
+            border: 1px solid #e0e0e0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .a-label {
+            font-weight: bold;
+            color: #27ae60;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .mic-drop {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px dashed #ccc;
+            font-size: 0.95em;
+            color: #555;
+            font-style: italic;
+        }
+
+        .highlight {
+            background: rgba(212, 175, 55, 0.2);
+            padding: 0 5px;
+            border-radius: 3px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #64748b;
+            font-size: 0.9em;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+
+        .social-links a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 5px;
+            font-weight: 600;
+        }
+
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { max-width: 100%; margin: 0; }
+            .page { box-shadow: none; border: 1px solid #eee; margin-bottom: 0; padding: 40px; }
+            .cover-page { color: white !important; background: #4a1c40 !important; -webkit-print-color-adjust: exact; }
+            .question-box { background-color: #f3e5f5 !important; -webkit-print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="page cover-page">
+        <div class="cover-icon">👑</div>
+        <h1>THE<br>EMPOWERMENT<br>SCRIPTS</h1>
+        <div class="bangla-title">নারী অধিকার নিয়ে ৫টি কঠিন প্রশ্নের স্মার্ট ও লজিক্যাল উত্তর</div>
+        <div class="tagline">How to Answer Tough Questions About Women in Islam</div>
+        
+        <div style="margin-top: 50px; font-size: 0.9em; opacity: 0.9;">
+            PREPARED BY<br>
+            <strong style="font-size: 1.2em;">ইহতিশামুল হক নাঈম</strong><br>
+            AI Engineer & Islamic Scholar
+        </div>
+    </div>
+
+    <div class="page">
+        <h2>ভূমিকা</h2>
+        <p class="intro-text">"তর্কে না জড়িয়ে লজিক দিয়ে জিতুন। হীনম্মন্যতা ঝেড়ে ফেলুন।"</p>
+        <p>বর্তমান সময়ে মুসলিম নারীদের প্রায়ই কিছু 'অস্বস্তিকর' প্রশ্নের মুখোমুখি হতে হয়। অনেকে সঠিক উত্তর না জানার কারণে হীনম্মন্যতায় ভোগেন।</p>
+        <p>এই গাইডে ৫টি কমন 'অ্যাটাক' এর বিপরীতে লজিক এবং মডার্ন উদাহরণসহ <strong>"Mic-Drop Answer"</strong> দেওয়া হয়েছে। এগুলো মুখস্ত করার দরকার নেই, লজিকটা বুঝলেই আপনি কনফিডেন্টলি উত্তর দিতে পারবেন।</p>
+    </div>
+
+    <div class="page">
+        <div class="script-card">
+            <div class="question-box">
+                <span class="q-label">❓ The Attack:</span>
+                <span class="q-text">"হিজাব কি নারীকে বন্দি করে রাখে না? এটা তো ব্যাকডেটেড।"</span>
+            </div>
+
+            <div class="answer-box">
+                <span class="a-label">✅ Smart Answer:</span>
+                <p>"হিজাব বন্দি করে না, বরং এটি <span class="highlight">ক্যাপিটালিজমের হাত থেকে নারীকে মুক্তি দেয়</span>।</p>
+                <p>মডার্ন ইন্ডাস্ট্রি চায় আমি আমার শরীর দেখিয়ে তাদের প্রোডাক্ট বেচি। আর হিজাব বলে—'আমার শরীর পাবলিক প্রপার্টি নয়, আমার মেধা ও ব্যক্তিত্বই আমার পরিচয়।'</p>
+                <div class="mic-drop">
+                    💡 <strong>Logic:</strong> হিজাব আসলে একটা পাওয়ার স্টেটমেন্ট—যা মানুষকে বাধ্য করে আমার রূপের দিকে না তাকিয়ে, আমার গুণের দিকে তাকাতে।
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="script-card">
+            <div class="question-box">
+                <span class="q-label">❓ The Attack:</span>
+                <span class="q-text">"ইসলামে নারীর উত্তরাধিকার অর্ধেক কেন? এটা কি বৈষম্য নয়?"</span>
+            </div>
+
+            <div class="answer-box">
+                <span class="a-label">✅ Smart Answer:</span>
+                <p>"ইসলামে 'সমতা' (Equality) নয়, <span class="highlight">'ন্যায়বিচার' (Equity)</span> আছে।</p>
+                <p>একজন পুরুষের উপার্জিত টাকা তার একার নয়—সেটা তার স্ত্রী, সন্তান ও বাবা-মায়ের জন্য খরচ করা বাধ্যতামূলক। কিন্তু নারীর টাকা শুধুই তার নিজের, সংসারে খরচ করতে সে বাধ্য নয়।</p>
+                <p>যে ব্যক্তির ওপর ৫ জনের দায়িত্ব, তাকে ডাবল দেওয়া আর যার ওপর কারো দায়িত্ব নেই তাকে এক ভাগ দেওয়া—এটাই তো প্রকৃত ন্যায়বিচার।"</p>
+                <div class="mic-drop">
+                    💡 <strong>Logic:</strong> অংকের হিসাবে নারী কম পেলেও, 'নিট প্রফিট' বা সঞ্চয়ের হিসাবে নারীই এগিয়ে।
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="script-card">
+            <div class="question-box">
+                <span class="q-label">❓ The Attack:</span>
+                <span class="q-text">"নারীদের কেন বহুবিবাহের অনুমতি নেই, যেখানে পুরুষরা পারে?"</span>
+            </div>
+
+            <div class="answer-box">
+                <span class="a-label">✅ Smart Answer:</span>
+                <p>"এটি বায়োলজিক্যাল এবং সোশিও-লজিক্যাল বিষয়। একজন সন্তানের মা কে—তা বায়োলজিক্যালি নিশ্চিত, কিন্তু বাবার পরিচয় নিশ্চিত করতে এই নিয়ম জরুরি (ডিএনএ টেস্ট থাকলেও বংশপরিচয় গুলিয়ে ফেলার রিস্ক থাকে)।</p>
+                <p>তাছাড়া, ইসলামে বহুবিবাহ পুরুষের জন্য 'কমান্ড' নয়, বরং কঠিন শর্তসাপেক্ষে একটি 'পারমিশন'—যা এতিম ও বিধবাদের সুরক্ষার জন্য এসেছিল।"</p>
+                <div class="mic-drop">
+                    💡 <strong>Logic:</strong> এটি পুরুষের 'ভোগ' এর জন্য নয়, নারীর 'সামাজিক নিরাপত্তা'র জন্য ডিজাইন করা।
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="script-card">
+            <div class="question-box">
+                <span class="q-label">❓ The Attack:</span>
+                <span class="q-text">"ইসলাম কি নারীকে ঘরের কোণে বন্দি করে রাখতে চায়? ক্যারিয়ার করতে দেয় না?"</span>
+            </div>
+
+            <div class="answer-box">
+                <span class="a-label">✅ Smart Answer:</span>
+                <p>"ইসলামের ইতিহাসের প্রথম বিজনেস টাইকুন ছিলেন একজন নারী—খাদিজা (রা.)। সেরা স্কলার ও লিডার ছিলেন আয়েশা (রা.)।</p>
+                <p>ইসলাম ক্যারিয়ার বা শিক্ষাকে নিষেধ করেনি, শুধু প্রায়োরিটি সেট করে দিয়েছে। ইসলাম নারীকে উপার্জনের 'বাধ্যবাধকতা' (Pressure) থেকে মুক্তি দিয়েছে যাতে সে পেটের দায়ে নয়, বরং নিজের প্যাশন ও সমাজ সেবার জন্য কাজ করতে পারে।"</p>
+                <div class="mic-drop">
+                    💡 <strong>Logic:</strong> এটা রেস্ট্রিকশন নয়, এটা প্রিভিলেজ (Privilege)।
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="script-card">
+            <div class="question-box">
+                <span class="q-label">❓ The Attack:</span>
+                <span class="q-text">"স্ত্রীকে কেন স্বামীর কথা শুনতে হবে? এটা তো পুরুষতন্ত্র।"</span>
+            </div>
+
+            <div class="answer-box">
+                <span class="a-label">✅ Smart Answer:</span>
+                <p>"যেকোনো প্রতিষ্ঠান বা জাহাজে যেমন দুজন ক্যাপ্টেন থাকলে তা ডুবে যাবে, তেমনি পরিবার নামক প্রতিষ্ঠানেও একজন 'টিম লিডার' বা 'আমির' থাকা জরুরি।</p>
+                <p>আল্লাহ পুরুষকে সেই <span class="highlight">দায়িত্ব (Responsibility)</span> দিয়েছেন, ক্ষমতা (Authority) নয়। লিডারশিপ মানে ডিক্টেটরশিপ নয়।"</p>
+                <div class="mic-drop">
+                    💡 <strong>Logic:</strong> ইসলামে স্ত্রীর কথা শোনাও সুন্নাহ, যেমন রাসুল (সা.) হুদায়বিয়ার সন্ধির সময় উম্মে সালামা (রা.) এর পরামর্শ মেনে নিয়েছিলেন।
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div style="font-weight: bold; color: var(--primary); font-size: 1.1em;">ইহতিশামুল হক নাঈম</div>
+            <div>AI Engineer & Islamic Scholar</div>
+            <div class="social-links" style="margin-top: 10px;">
+                <a href="https://www.facebook.com/naeemazhar2" target="_blank">Facebook</a> • 
+                <a href="https://www.youtube.com/@IHTISHAMUL" target="_blank">YouTube</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
